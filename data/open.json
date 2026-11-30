@@ -1,1 +1,44 @@
-[]
+[
+ {
+  "book": "edge3c",
+  "ticker": "KXBTC15M-26NOV301545-45",
+  "close": 1796071500.0,
+  "entry_ts": 1796070673,
+  "entry_utc": "2026-11-30 20:31:13",
+  "side": "NO",
+  "px": 0.38,
+  "n": 171,
+  "fee": 2.83,
+  "p_model": 0.5433,
+  "edge": 0.0567,
+  "S": 57872.35,
+  "K": 57858.73,
+  "tau_min": 13.783,
+  "sigma_tau": 0.002732,
+  "yes_bid": 0.62,
+  "yes_ask": 0.63,
+  "top_qty": 9378.32,
+  "quote_age_ms": 26
+ },
+ {
+  "book": "edge5c",
+  "ticker": "KXBTC15M-26NOV301545-45",
+  "close": 1796071500.0,
+  "entry_ts": 1796070673,
+  "entry_utc": "2026-11-30 20:31:13",
+  "side": "NO",
+  "px": 0.38,
+  "n": 171,
+  "fee": 2.83,
+  "p_model": 0.5433,
+  "edge": 0.0567,
+  "S": 57872.35,
+  "K": 57858.73,
+  "tau_min": 13.783,
+  "sigma_tau": 0.002732,
+  "yes_bid": 0.62,
+  "yes_ask": 0.63,
+  "top_qty": 9378.32,
+  "quote_age_ms": 26
+ }
+]
